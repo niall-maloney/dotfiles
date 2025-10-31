@@ -1,0 +1,15 @@
+macos-auto-secure-input = true
+mouse-hide-while-typing = true
+
+window-padding-x 	    = 16
+window-padding-y 	    = 8
+
+font-family 		    = "Geist Mono"
+bold-is-bright		    = true
+
+theme 			        = dark:Catppuccin Mocha,light:Catppuccin Mocha
+macos-titlebar-style 	= transparent
+macos-icon		        = custom-style
+macos-icon-frame	    = plastic
+macos-icon-ghost-color	= #767AF2
+macos-icon-screen-color	= #575BC7

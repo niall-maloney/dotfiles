@@ -3,9 +3,9 @@ alias ...="cd ../.."
 
 plugins=( git )
 
-source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
-source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-fpath+=$HOMEBREW_PREFIX/share/zsh-completions
+source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+fpath+=$(brew --prefix)/share/zsh-completions
 
 export ZSH="$HOME/.oh-my-zsh"
 autoload -U compinit && compinit
